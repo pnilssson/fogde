@@ -30,7 +30,7 @@ class File {
 function open(file: File) {
   let shown = file.text;
   const kept = vi.fn();
-  const session: NoteSession = new NoteSession(
+  const session = new NoteSession(
     file.text,
     String(file.version),
     {
